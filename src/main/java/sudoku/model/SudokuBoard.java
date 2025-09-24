@@ -1,4 +1,5 @@
 // src/sudoku/model/SudokuBoard.java
+// Represents a 9x9 Sudoku board
 package sudoku.model;
 
 public class SudokuBoard {

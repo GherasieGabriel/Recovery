@@ -1,4 +1,5 @@
 // src/main/java/sudoku/controller/GuiController.java
+// Controller for the JavaFX GUI version of the Sudoku application
 package sudoku.controller;
 
 import javafx.application.Platform;

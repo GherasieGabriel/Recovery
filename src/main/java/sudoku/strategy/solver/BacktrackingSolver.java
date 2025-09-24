@@ -1,4 +1,5 @@
 // src/main/java/sudoku/strategy/solver/BacktrackingSolver.java
+// Backtracking-based Sudoku solver implementation
 package sudoku.strategy.solver;
 
 import sudoku.util.SudokuChecker;

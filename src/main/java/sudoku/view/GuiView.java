@@ -1,4 +1,5 @@
 // src/main/java/sudoku/view/GuiView.java
+// Description: A JavaFX-based GUI view for displaying and interacting with a Sudoku board.
 package sudoku.view;
 
 import javafx.geometry.Pos;

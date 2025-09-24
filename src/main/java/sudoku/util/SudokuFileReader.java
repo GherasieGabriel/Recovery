@@ -1,4 +1,5 @@
 // src/main/java/sudoku/util/SudokuFileReader.java
+// A utility class to read Sudoku puzzles from a file or console input.
 package sudoku.util;
 
 import sudoku.model.SudokuBoard;

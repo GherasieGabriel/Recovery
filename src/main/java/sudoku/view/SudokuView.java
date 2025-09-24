@@ -1,3 +1,4 @@
+// src/main/java/sudoku/view/SudokuView.java
 package sudoku.view;
 
 import sudoku.model.SudokuBoard;

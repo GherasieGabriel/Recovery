@@ -1,3 +1,5 @@
+// src/main/java/sudoku/util/SudokuSet.java
+// A utility class to manage possible states for a Sudoku cell
 package sudoku.util;
 import sudoku.model.SudokuBoard;
 import java.util.HashSet;

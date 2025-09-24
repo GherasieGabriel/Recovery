@@ -1,4 +1,5 @@
 // src/main/java/sudoku/strategy/generator/SudokuGenerator.java
+// Sudoku puzzle generator ensuring unique solution
 package sudoku.strategy.generator;
 
 import sudoku.model.SudokuBoard;

@@ -1,3 +1,4 @@
+// src/main/java/sudoku/strategy/generator/GeneratorStrategy.java
 package sudoku.strategy.generator;
 
 import sudoku.model.SudokuBoard;

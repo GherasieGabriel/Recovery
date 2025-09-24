@@ -1,9 +1,9 @@
 // src/sudoku/util/SudokuChecker.java
+// A utility class for checking Sudoku board validity and finding next moves.
 package sudoku.util;
 
 import sudoku.model.SudokuBoard;
 import java.util.Set;
-import java.util.HashSet;
 
 public class SudokuChecker {
     /** Check if placing num at (row, col) is valid according to Sudoku rules */

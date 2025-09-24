@@ -1,4 +1,5 @@
 // src/main/java/sudoku/controller/SudokuController.java
+// Main controller for console-based Sudoku application
 package sudoku.controller;
 
 import sudoku.model.SudokuBoard;
