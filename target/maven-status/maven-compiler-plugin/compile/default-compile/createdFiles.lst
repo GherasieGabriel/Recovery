@@ -7,11 +7,13 @@ sudoku\controller\SudokuController.class
 sudoku\view\ConsoleView.class
 sudoku\util\SudokuSet.class
 sudoku\view\SudokuView.class
+sudoku\controller\StartController.class
 sudoku\strategy\solver\BacktrackingSolver$Mode.class
 sudoku\strategy\solver\SolverStrategy.class
 sudoku\util\SudokuReader.class
-sudoku\view\IGuiView.class
+sudoku\view\StartView.class
 sudoku\controller\GuiController.class
+sudoku\controller\GuiController$CellPos.class
 sudoku\strategy\solver\SolutionCounter.class
 sudoku\view\GuiView.class
 sudoku\app\Main.class

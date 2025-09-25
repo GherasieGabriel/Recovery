@@ -19,6 +19,7 @@ public class GuiView {
     private final Button solveButton = new Button("Solve");
     private final Button hintButton = new Button("Hint");
     private final Label messageLabel = new Label();
+    private final Label timerLabel = new Label();
     private final VBox root;
 
     public GuiView() {
@@ -41,7 +42,7 @@ public class GuiView {
         toolbar.setAlignment(Pos.CENTER);
 
         // combine grid, toolbar, and status label
-        root = new VBox(10, grid, toolbar, messageLabel);
+        root = new VBox(10, grid, toolbar, messageLabel, timerLabel);
         root.setAlignment(Pos.CENTER);
     }
 
@@ -61,4 +62,5 @@ public class GuiView {
     public Button getSolveButton() { return solveButton; }
     public Button getHintButton() { return hintButton; }
     public Label getMessageLabel() { return messageLabel; }
+    public Label getTimerLabel() { return timerLabel; }
 }

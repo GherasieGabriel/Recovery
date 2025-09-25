@@ -1,5 +1,6 @@
 C:\Users\coden\IdeaProjects\Recovery\src\main\java\sudoku\app\Main.java
 C:\Users\coden\IdeaProjects\Recovery\src\main\java\sudoku\controller\GuiController.java
+C:\Users\coden\IdeaProjects\Recovery\src\main\java\sudoku\controller\StartController.java
 C:\Users\coden\IdeaProjects\Recovery\src\main\java\sudoku\controller\SudokuController.java
 C:\Users\coden\IdeaProjects\Recovery\src\main\java\sudoku\model\SudokuBoard.java
 C:\Users\coden\IdeaProjects\Recovery\src\main\java\sudoku\strategy\generator\GeneratorStrategy.java
@@ -14,5 +15,5 @@ C:\Users\coden\IdeaProjects\Recovery\src\main\java\sudoku\util\SudokuReader.java
 C:\Users\coden\IdeaProjects\Recovery\src\main\java\sudoku\util\SudokuSet.java
 C:\Users\coden\IdeaProjects\Recovery\src\main\java\sudoku\view\ConsoleView.java
 C:\Users\coden\IdeaProjects\Recovery\src\main\java\sudoku\view\GuiView.java
-C:\Users\coden\IdeaProjects\Recovery\src\main\java\sudoku\view\IGuiView.java
+C:\Users\coden\IdeaProjects\Recovery\src\main\java\sudoku\view\StartView.java
 C:\Users\coden\IdeaProjects\Recovery\src\main\java\sudoku\view\SudokuView.java
